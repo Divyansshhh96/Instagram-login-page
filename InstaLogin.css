@@ -1,0 +1,81 @@
+html, body {
+    background-color: black;
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    color: beige;
+}
+
+.box {
+    background-color: rgb(200, 202, 202);
+    width: 350px;
+    padding: 30px 20px;
+    border: 1px solid rgb(205, 212, 212);
+    border-radius: 0%;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    color: white;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.Photo {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 3px solid white;
+}
+
+.FORM {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.FORM input[type="text"],
+.FORM input[type="email"],
+.FORM input[type="number"],
+.FORM input[type="password"] {
+    padding: 10px;
+    border: 1px solid cadetblue;
+    border-radius: 0%;
+    background-color: rgb(219, 207, 207);
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.FORM input[type="submit"] {
+    padding: 10px;
+    background-color:purple;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.FORM input[type="submit"]:hover {
+    background-color: #00bcd4;
+    color: black;
+}
+.Or{
+    color: black;
+}
+.Or p {
+    color: black;
+}
+
+.FP p {
+    color: black;
+
+}
